@@ -1,4 +1,4 @@
-# Intelligent Assistant
+# Intelligent Companion
 
 A Java-based local assistant project with a browser interface, speech features, local data storage, and optional face login. This is a coursework project; some features require local models and services to be installed separately.
 
